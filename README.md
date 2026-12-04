@@ -1,4 +1,4 @@
-# mongo-oid-purge
+# mongodb-housekeeping
 
 Throttled, replication-aware purge of old MongoDB documents, using the timestamp
 already embedded in every ObjectId `_id`.
