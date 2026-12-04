@@ -230,3 +230,7 @@ window, and logs.
 | Frequent `replication lag ... pausing` | Lower `BATCH_SIZE` or raise `SLEEP_MS`; check secondary health. |
 | `previous run still active, skipping` | Last run exceeded 24 h; set `MAX_RUNTIME_MIN`. |
 | Production latency rises during the run | Lower `BATCH_SIZE`, raise `SLEEP_MS`, or move the window. |
+
+## License
+
+[MIT](LICENSE) © 2026 Pradeep Sanjaya
