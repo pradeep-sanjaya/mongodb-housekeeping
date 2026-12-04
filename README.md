@@ -1,11 +1,10 @@
 # mongodb-housekeeping
 
-Throttled, replication-aware purge of old MongoDB documents, using the timestamp
-already embedded in every ObjectId `_id`.
+Throttled, replication-aware purge of old MongoDB documents using the ObjectId
+timestamp in `_id`: no backfill, no new index, nightly cron wrapper included.
 
-No new field, no backfill, no new index: deletes are driven by the existing `_id`
-index, in small batches, paced by the replica set so production traffic is not
-affected.
+Deletes run in small batches on the existing `_id` index, paced by the replica set
+so production traffic is not affected.
 
 ## Why `_id`?
 
