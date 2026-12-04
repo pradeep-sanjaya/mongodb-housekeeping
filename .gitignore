@@ -1,0 +1,3 @@
+# Holds credentials
+purge.env
+*.log

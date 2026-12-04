@@ -1,0 +1,10 @@
+# Install with: crontab -e  (as the service user), and paste the lines below,
+# or drop into /etc/cron.d/mongo-purge with a user field added after the schedule.
+#
+# Runs at 02:00 Riyadh time. CRON_TZ is honoured by cronie (RHEL/Rocky/Fedora/Amazon Linux).
+# Debian/Ubuntu cron ignores it and uses server time: if that server is on UTC,
+# drop CRON_TZ and use "0 23 * * *" (23:00 UTC = 02:00 KSA).
+
+MAILTO=dba-alerts@example.com
+CRON_TZ=Asia/Riyadh
+0 2 * * * /opt/mongo-purge/run_purge.sh
